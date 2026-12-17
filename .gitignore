@@ -1,0 +1,4 @@
+*.dylib
+*.backup
+.DS_Store
+*.log
