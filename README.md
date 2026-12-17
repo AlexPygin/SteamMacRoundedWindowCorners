@@ -2,6 +2,13 @@
 
 Makes the Steam window have the same 16pt corner radius as all other windows on MacOS 27+
 
+<table>
+  <tr>
+    <td><img src="images/RoundedCorners1.png" alt="Steam rounded corner 1" /></td>
+    <td><img src="images/RoundedCorners2.png" alt="Steam rounded corner 2" /></td>
+  </tr>
+</table>
+
 ## How this works
 
 `steam_rounded.m` compiles into a tiny universal (`arm64` + `x86_64`) dynamic library (`steam_rounded.dylib`) loaded into Steam via `DYLD_INSERT_LIBRARIES`. At launch, it:
